@@ -1,0 +1,8 @@
+{
+    "name": "AdManager",
+    "version": "1.0.0",
+    "description": "Advertisement manager plugin. Create ad zones, place ad blocks anywhere on your site, track impressions and clicks, manage advertisers, and view performance metrics.",
+    "author": "Routsy",
+    "requires": [],
+    "class": "RoutsyAdManagerPlugin"
+}
